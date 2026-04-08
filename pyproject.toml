@@ -14,7 +14,7 @@ dependencies = [
 	"qwen-vl-utils==0.0.8",
 	"swanlab==0.6.8",
 	"torchvision==0.23.0",
-	"transformers==4.55.4",
+	"transformers==5.0.0rc3",
 ]
 
 [[tool.uv.index]]
